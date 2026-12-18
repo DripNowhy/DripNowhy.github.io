@@ -24,7 +24,7 @@ const fallbackConfig = {
             title: 'Twitter'
         },
         cv: {
-            url: 'pdf/CV.pdf?v=20261113-v13',
+            url: 'pdf/CV.pdf?v=20261218-v14',
             icon: 'fa-solid fa-file-lines',
             title: 'CV'
         },
